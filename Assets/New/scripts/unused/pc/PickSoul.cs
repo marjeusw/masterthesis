@@ -8,6 +8,7 @@ public class PickSoul : MonoBehaviour
 {
     private int sceneNum = 1;
     public AnnouncementTIme announcement;
+    public SceneFader fader;
     // Start is called before the first frame update
     private void Start()
     {
@@ -21,14 +22,15 @@ public class PickSoul : MonoBehaviour
         //set bool true in coroutine for this and when true, next time trigger here change scene
         if(announcement.announcementFinished)
         {
-            SceneChange();
+           
+            fader.FadeAndLoad("Rooms", 1f);
         }
         
     }
-
-    public void SceneChange()
-    {
-        SceneManager.LoadScene(sceneNum);
-    }
+    //not needed thx to fade and load
+    //public void SceneChange()
+    //{
+    //    SceneManager.LoadScene(sceneNum);
+    //}
 
 }

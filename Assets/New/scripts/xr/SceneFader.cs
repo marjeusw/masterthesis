@@ -68,7 +68,7 @@ public class SceneFader : MonoBehaviour
             imageGood.color = c;
             yield return null;
         }
-        SceneManager.LoadScene("candles");
+        SceneManager.LoadScene(sceneName);
     }
 
     IEnumerator FadeOutGood()
@@ -96,13 +96,13 @@ public class SceneFader : MonoBehaviour
             imageBad.color = c;
             yield return null;
         }
-        SceneManager.LoadScene("candles");
+        SceneManager.LoadScene(sceneName);
     }
 
     IEnumerator FadeOutBad()
     {
         float t = 0;
-        Color c = imageGood.color;
+        Color c = imageBad.color;
         while (t < 1)
         {
             t += Time.deltaTime;
@@ -125,4 +125,7 @@ public class SceneFader : MonoBehaviour
             yield return null;
         }
     }
+
+
+  
 }

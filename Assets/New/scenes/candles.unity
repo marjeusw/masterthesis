@@ -4964,6 +4964,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   announcement: {fileID: 60383399}
+  fader: {fileID: 0}
 --- !u!114 &54029253
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5187,7 +5188,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   LimboJam: {fileID: 1760271931}
   LimboAnnouncement: {fileID: 939460867}
-  announcementClip: {fileID: 8300000, guid: 681d8cb47f6ec1e4f8a0b97a887a757c, type: 3}
+  announcementClip: {fileID: 8300000, guid: 4d1a157b8c44a3644ad294c62da9ea9e, type: 3}
   soul: {fileID: 54029252}
   isAnnounced: 0
   announcementFinished: 0
@@ -15637,6 +15638,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   announcement: {fileID: 60383399}
+  fader: {fileID: 5275086781554569555}
 --- !u!1 &164013758 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1096232077998711156, guid: 27024f5809f4a4347b9cd7f26a1bdf93,
@@ -25060,7 +25062,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &216232036
 Transform:
   m_ObjectHideFlags: 0
