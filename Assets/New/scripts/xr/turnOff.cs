@@ -14,6 +14,7 @@ public class turnOff : MonoBehaviour
     public GameObject candlesAndSoul;
     public GameObject DemoText;
     public GameObject Canvas;
+    public GameObject Screen;
 
     public nextLine line;
     // Start is called before the first frame update
@@ -27,6 +28,9 @@ public class turnOff : MonoBehaviour
             DemoText.SetActive(true);
 
             //in normal gameplay transform user to grave scene (turn off staging+ball and sphere, and turn on terrain) in here instead (because they don't need to redo the tutorial)
+
+            //turn tutorial off in 2nd playthrough cause respawning in theatre kinda cool too
+            Screen.SetActive(false);
         }
     }
 

@@ -13,6 +13,7 @@ public class FloorHitRespawn : MonoBehaviour
     public Transform teleportPoint;
     public GameObject floor;
     public ParticleSystem smoke;
+    public GameObject repeatImage;
 
     public float rX = 0;
     public float rY = 0;
@@ -47,6 +48,7 @@ public class FloorHitRespawn : MonoBehaviour
             if (r.tag == "Poof") //immediate children of the object with tag poof will get their mesh renderers disabled
             {
                 r.enabled = false;
+                repeatImage.SetActive(false);
             }
             else
             {
@@ -77,6 +79,7 @@ public class FloorHitRespawn : MonoBehaviour
         {
             r.enabled = true;
         }
+        repeatImage.SetActive(true);
         //for not nested children
         
     }

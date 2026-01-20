@@ -59,7 +59,7 @@ public class nextLine : MonoBehaviour
     {
         PortalLine.SetActive(true);
         PortalPlane.SetActive(true);
-        CylinderVideo.SetActive(false);
+        //CylinderVideo.SetActive(false); //might need it again but not rn
         
     }
 

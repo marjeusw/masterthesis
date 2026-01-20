@@ -18783,6 +18783,7 @@ MonoBehaviour:
   teleportPoint: {fileID: 1760010825}
   floor: {fileID: 1709400522}
   smoke: {fileID: 1538083320}
+  repeatImage: {fileID: 0}
   rX: 0
   rY: 0
   rZ: 0
@@ -64320,6 +64321,7 @@ MonoBehaviour:
   teleportPoint: {fileID: 1387089635}
   floor: {fileID: 1709400522}
   smoke: {fileID: 2082142292}
+  repeatImage: {fileID: 1525929795}
   rX: 0
   rY: 0
   rZ: 0
@@ -79724,6 +79726,7 @@ MonoBehaviour:
   teleportPoint: {fileID: 1760010825}
   floor: {fileID: 1709400522}
   smoke: {fileID: 1538083320}
+  repeatImage: {fileID: 113751103}
   rX: 0
   rY: -90
   rZ: 0
@@ -88172,6 +88175,7 @@ MonoBehaviour:
   teleportPoint: {fileID: 966271683}
   floor: {fileID: 1709400522}
   smoke: {fileID: 506123991}
+  repeatImage: {fileID: 37585796}
   rX: 0
   rY: 95
   rZ: 0
@@ -116764,6 +116768,7 @@ MonoBehaviour:
   teleportPoint: {fileID: 973848364}
   floor: {fileID: 1709400522}
   smoke: {fileID: 1592874867}
+  repeatImage: {fileID: 0}
   rX: 0
   rY: 6
   rZ: 0
