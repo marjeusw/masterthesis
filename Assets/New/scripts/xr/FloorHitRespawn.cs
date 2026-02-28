@@ -61,7 +61,7 @@ public class FloorHitRespawn : MonoBehaviour
 
         //return it to its normal position & rotation without the velocity
         Rigidbody rb = GetComponent<Rigidbody>();
-        rb.velocity = Vector3.zero;
+        rb.linearVelocity = Vector3.zero;
         rb.angularVelocity = Vector3.zero;
         this.transform.position = Vector3.zero;
         this.transform.rotation = Quaternion.identity;

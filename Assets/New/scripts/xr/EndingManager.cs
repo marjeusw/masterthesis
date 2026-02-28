@@ -39,6 +39,11 @@ public class EndingManager : MonoBehaviour
     //soul disappear after ending (so not in fade away)
     public GameObject Soul;
 
+    //for the sudiosourcedilemma (mp4 format is chopping the audio so just use clip instead)
+    public AudioSource endingAudio;
+    public AudioClip goodAudio;
+    public AudioClip badAudio;
+
     void Start()
     {
         score = 0;
@@ -116,7 +121,11 @@ public class EndingManager : MonoBehaviour
         videoPlayerFront.clip = clipFrontGood;
         videoPlayerFront.Play();
         isPlayed = true;
-        
+
+        //audiofix
+        endingAudio.clip = goodAudio;
+        endingAudio.Play();
+
         StartCoroutine(waitForVideoPlayer(true)); //good ending
         return;
     }
@@ -132,7 +141,11 @@ public class EndingManager : MonoBehaviour
         videoPlayerFront.clip = clipFrontBad;
         videoPlayerFront.Play();
         isPlayed = true;
-        
+
+        //audiofix
+        endingAudio.clip = badAudio;
+        endingAudio.Play();
+
         StartCoroutine(waitForVideoPlayer(false)); //bad ending
         return;
     }
