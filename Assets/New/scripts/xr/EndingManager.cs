@@ -82,7 +82,7 @@ public class EndingManager : MonoBehaviour
 
     public void DecreaseScoreBy1() //after diary is opened
     {
-        score -= 1; //maybe later I'll make this -2 to be an actual punishment since rn its just making the diary not count as a found object
+        score += -2; //maybe later I'll make this -2 to be an actual punishment since rn its just making the diary not count as a found object //did noww
         Debug.Log("Score is 1 less");
         nothingUsed = false;
     }
@@ -174,9 +174,9 @@ public class EndingManager : MonoBehaviour
     {
         Debug.Log("routinestart");
         Debug.Log("Waiting before checking video state...");
-        yield return new WaitForSeconds(15f); // <-- Wait 15 seconds first for good measure (otherwise it'll fade out immediately)
+        yield return new WaitForSeconds(7f); // <-- Wait 15 seconds first for good measure (otherwise it'll fade out immediately)
         yield return new WaitUntil(() => !videoPlayer.isPlaying); //waits till video in the back is ended (since one front video is always looping due to time constraints  no full animation
-        yield return new WaitForSeconds(3f); // prevent immediate scene switch
+        yield return new WaitForSeconds(0.5f); // prevent immediate scene switch
         Debug.Log("coroutine end");
         isPlayed = false;
         Soul.SetActive(false);
